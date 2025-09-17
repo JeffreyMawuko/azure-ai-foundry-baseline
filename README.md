@@ -379,6 +379,8 @@ Additionally, a few of the resources deployed enter soft delete status which wil
 
 ## Production readiness changes
 
+Robustness, Resilience, and Enterprise-Grade Design. The level of robustness ensures enterprises can adopt Azure AI Foundry with confidence, knowing the solution can withstand failures, maintain compliance, and recover quickly from incidents.
+
 The infrastructure as code included in this repository has a few configurations that are made only to enable a smoother and less expensive deployment experience when you are first trying this implementation out. These settings are not recommended for production deployments, and you should evaluate each of the settings before deploying to production. Those settings all have a comment next to them that starts with `Production readiness change:`.
 
 ## Contributions
@@ -388,3 +390,4 @@ Please see our [Contributor guide](./CONTRIBUTING.md).
 This project has adopted the [Microsoft Open Source Code of Conduct](https://opensource.microsoft.com/codeofconduct/). For more information see the [Code of Conduct FAQ](https://opensource.microsoft.com/codeofconduct/faq/) or contact <opencode@microsoft.com> with any additional questions or comments.
 
 With :heart: from Azure Patterns & Practices, [Azure Architecture Center](https://azure.com/architecture).
+
